@@ -319,6 +319,10 @@ header p{opacity:.6!important}
 .grid>.app::after{content:"›";margin-left:auto;color:var(--muted);font-size:1.4rem}
 .gt{width:100%;font-size:.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:1rem 0 .45rem .4rem}
 .gt{display:none!important}
+.grid>.app{border-radius:14px!important;padding:.75rem 1rem!important;margin-bottom:.5rem!important;transition:background .12s}
+.grid .name{font-weight:500}
+.grid>.app:active{background:#d1d1d6!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .grid>.app:active{background:#3a3a3c!important}}
 .grid>.app{touch-action:manipulation!important;cursor:pointer!important}
 .gm{background:#fff}.gm img{display:block;width:100%;height:100%;object-fit:cover}
 .grid>.app[data-pend="Telegram"],.grid>a.app[href*="tiktok"]{display:none!important}
