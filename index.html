@@ -282,7 +282,7 @@ header p{opacity:.6!important}
   var map=[['Instagram','instagram'],['Telegram','telegram'],['Spotify','spotify'],['Discord','discord'],['Skoob','skoob']];
   var hit=null;
   map.forEach(function(m){if(!hit&&src.indexOf(m[1])>-1)hit=m[0];});
-  if(!hit)return;
+  return;
   var el=[].slice.call(grid.querySelectorAll('.app')).filter(function(a){return a.querySelector('.name').textContent===hit;})[0];
   if(!el)return;
   el.classList.add('from');
@@ -440,5 +440,6 @@ nav.grid,.grid{flex:1 1 0!important;min-height:0!important;display:flex!importan
 .opt:active,.close:active{transform:scale(.98)}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 </style>
+<style id="no-via">.via{display:none!important}</style>
 </body>
 </html>
