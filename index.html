@@ -420,26 +420,19 @@ body{background:#f2f2f7!important}
 @media (prefers-color-scheme:dark){body{background:#000!important}.grid>.app{background:#2c2c2e!important;border:1px solid #48484a!important;box-shadow:none!important}.grid>.app:active{background:#3a3a3c!important}}
 </style>
 <style id="no-outline">*{-webkit-tap-highlight-color:transparent!important}a,a:focus,a:focus-visible,a:active,.app,.app:focus,.app:focus-visible,button,button:focus,button:focus-visible,.opt:focus,.opt:focus-visible,.close:focus,.close:focus-visible{outline:none!important}</style>
-<style id="compact">
-main{padding:1rem .9rem 1rem!important;gap:.8rem!important}
-header{gap:.35rem!important}
-header .pfp{width:3.6rem!important;height:3.6rem!important}
-h1{font-size:1.25rem!important}
-header p{font-size:.8rem!important;margin:0!important}
-.grid>.app{padding:.55rem .9rem!important;margin-bottom:.4rem!important}
-.grid .icon{width:2.6rem!important;height:2.6rem!important}
-.hint{display:none!important}
-</style>
-<style id="compact2">
-main{padding:.6rem .8rem .6rem!important;gap:.5rem!important}
-header{flex-direction:row!important;text-align:left!important;gap:.7rem!important;align-items:center!important}
-header .pfp{width:3rem!important;height:3rem!important;flex:none}
-header h1{font-size:1.1rem!important;margin:0!important}
-header p{font-size:.72rem!important;margin:0!important;line-height:1.2}
-.grid>.app{padding:.35rem .8rem!important;margin-bottom:.3rem!important;border-radius:12px!important}
-.grid .icon{width:2.3rem!important;height:2.3rem!important}
-.grid .name{font-size:.95rem!important}
-</style>
 <style id="no-from">.app.from .icon{outline:none!important}.app.from .icon::after{display:none!important;content:none!important}</style>
+<style id="fill">
+html,body{height:100%;margin:0}
+main{box-sizing:border-box!important;height:100vh!important;height:100dvh!important;max-width:30rem!important;padding:.9rem 1rem calc(.9rem + env(safe-area-inset-bottom))!important;gap:.7rem!important;display:flex!important;flex-direction:column!important}
+header{flex:none;flex-direction:column!important;text-align:center!important;gap:.4rem!important;align-items:center!important}
+header .pfp{width:3.8rem!important;height:3.8rem!important}
+.hd h1{font-size:1.3rem!important;margin:0 0 .2rem!important}
+.hd p{font-size:.8rem!important;margin:0!important;line-height:1.25}
+nav.grid,.grid{flex:1 1 0!important;min-height:0!important;display:flex!important;flex-direction:column!important;gap:.45rem!important}
+.grid>.app{flex:1 1 0!important;min-height:0!important;margin:0!important;padding:0 1rem!important;border-radius:14px!important;display:flex!important;align-items:center!important}
+.grid>.app[data-pend="Telegram"],.grid>a.app[href*="tiktok"]{display:none!important}
+.grid .icon{width:2.7rem!important;height:2.7rem!important;flex:none}
+.grid .name{font-size:1rem!important}
+</style>
 </body>
 </html>
