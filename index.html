@@ -414,5 +414,11 @@ header p,:root:not([data-theme="light"]) header p{color:var(--ink)!important;opa
   [].slice.call(document.querySelectorAll('.grid .icon:not(.tg)')).forEach(fix);
 })();
 </script>
+<style id="btn-fix">
+body{background:#f2f2f7!important}
+.grid>.app{background:#fff!important;border:1px solid #d1d1d6!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important}
+.grid>.app:active{background:#e5e5ea!important}
+@media (prefers-color-scheme:dark){body{background:#000!important}.grid>.app{background:#2c2c2e!important;border:1px solid #48484a!important;box-shadow:none!important}.grid>.app:active{background:#3a3a3c!important}}
+</style>
 </body>
 </html>
