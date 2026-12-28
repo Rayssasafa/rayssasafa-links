@@ -104,7 +104,7 @@ h1{font-size:1.9rem;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
   <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
     <h2 id="sheet-title">Discord</h2>
     <a class="opt" id="copy-user" href="https://discord.com/users/1351639716990287912">
-      <strong id="copy-label">Minha conta</strong>
+      <strong id="copy-label">Rayssa Safa</strong>
       <span>@rayssasafa · abre meu perfil</span>
     </a>
     <a class="opt" href="https://discord.gg/PDByVzQRU">
@@ -127,7 +127,7 @@ h1{font-size:1.9rem;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
   document.getElementById('copy-user').addEventListener('click',function(){
     return;
     var label=document.getElementById('copy-label');
-    function done(){label.textContent='Copiado: @rayssasafa';setTimeout(function(){label.textContent='Minha conta';},2000);}
+    function done(){label.textContent='Copiado: @rayssasafa';setTimeout(function(){label.textContent='Rayssa Safa';},2000);}
     try{navigator.clipboard.writeText('rayssasafa').then(done,function(){label.textContent='Usuário: rayssasafa';});}
     catch(err){label.textContent='Usuário: rayssasafa';}
   });
